@@ -9,7 +9,7 @@ image: "assets/img/young-boorboor2-800.webp"
 
 <div class="row mt-3">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/young-boorboor2.jpg" class="img-fluid rounded z-depth-1" %}
+        <a href="{{ '/assets/img/young-boorboor2.jpg' | relative_url }}" target="_blank" rel="noopener" aria-label="Open the full photo in a new tab">{% include figure.liquid loading="eager" path="assets/img/young-boorboor2.jpg" class="img-fluid rounded z-depth-1" %}</a>
     </div>
 </div>
 <div class="caption">
@@ -25,10 +25,10 @@ The display wall served as both the subject and the backdrop, from 3D visualizat
 
 <div class="row mt-3">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="lazy" path="assets/img/young-boorboor1.jpg" class="img-fluid rounded z-depth-1" %}
+        <a href="{{ '/assets/img/young-boorboor1.jpg' | relative_url }}" target="_blank" rel="noopener" aria-label="Open the full photo in a new tab">{% include figure.liquid loading="lazy" path="assets/img/young-boorboor1.jpg" class="img-fluid rounded z-depth-1" %}</a>
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="lazy" path="assets/img/young-boorboor3.jpg" class="img-fluid rounded z-depth-1" %}
+        <a href="{{ '/assets/img/young-boorboor3.jpg' | relative_url }}" target="_blank" rel="noopener" aria-label="Open the full photo in a new tab">{% include figure.liquid loading="lazy" path="assets/img/young-boorboor3.jpg" class="img-fluid rounded z-depth-1" %}</a>
     </div>
 </div>
 <div class="caption">
@@ -37,10 +37,10 @@ The display wall served as both the subject and the backdrop, from 3D visualizat
 
 <div class="row mt-3">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="lazy" path="assets/img/young-portrait1.jpg" class="img-fluid rounded z-depth-1" %}
+        <a href="{{ '/assets/img/young-portrait1.jpg' | relative_url }}" target="_blank" rel="noopener" aria-label="Open the full photo in a new tab">{% include figure.liquid loading="lazy" path="assets/img/young-portrait1.jpg" class="img-fluid rounded z-depth-1" %}</a>
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="lazy" path="assets/img/young-portrait2.jpg" class="img-fluid rounded z-depth-1" %}
+        <a href="{{ '/assets/img/young-portrait2.jpg' | relative_url }}" target="_blank" rel="noopener" aria-label="Open the full photo in a new tab">{% include figure.liquid loading="lazy" path="assets/img/young-portrait2.jpg" class="img-fluid rounded z-depth-1" %}</a>
     </div>
 </div>
 <div class="caption">
@@ -49,18 +49,18 @@ The display wall served as both the subject and the backdrop, from 3D visualizat
 
 <div class="row mt-3">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="lazy" path="assets/img/young-teaching1.jpg" class="img-fluid rounded z-depth-1" %}
+        <a href="{{ '/assets/img/young-teaching1.jpg' | relative_url }}" target="_blank" rel="noopener" aria-label="Open the full photo in a new tab">{% include figure.liquid loading="lazy" path="assets/img/young-teaching1.jpg" class="img-fluid rounded z-depth-1" %}</a>
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="lazy" path="assets/img/young-teaching2.jpg" class="img-fluid rounded z-depth-1" %}
+        <a href="{{ '/assets/img/young-teaching2.jpg' | relative_url }}" target="_blank" rel="noopener" aria-label="Open the full photo in a new tab">{% include figure.liquid loading="lazy" path="assets/img/young-teaching2.jpg" class="img-fluid rounded z-depth-1" %}</a>
     </div>
 </div>
 <div class="row mt-3">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="lazy" path="assets/img/young-teaching3.jpg" class="img-fluid rounded z-depth-1" %}
+        <a href="{{ '/assets/img/young-teaching3.jpg' | relative_url }}" target="_blank" rel="noopener" aria-label="Open the full photo in a new tab">{% include figure.liquid loading="lazy" path="assets/img/young-teaching3.jpg" class="img-fluid rounded z-depth-1" %}</a>
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="lazy" path="assets/img/young-teaching4.jpg" class="img-fluid rounded z-depth-1" %}
+        <a href="{{ '/assets/img/young-teaching4.jpg' | relative_url }}" target="_blank" rel="noopener" aria-label="Open the full photo in a new tab">{% include figure.liquid loading="lazy" path="assets/img/young-teaching4.jpg" class="img-fluid rounded z-depth-1" %}</a>
     </div>
 </div>
 <div class="caption">
@@ -69,7 +69,7 @@ The display wall served as both the subject and the backdrop, from 3D visualizat
 
 <div class="row mt-3">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="lazy" path="assets/img/young-teaching5.jpg" class="img-fluid rounded z-depth-1" %}
+        <a href="{{ '/assets/img/young-teaching5.jpg' | relative_url }}" target="_blank" rel="noopener" aria-label="Open the full photo in a new tab">{% include figure.liquid loading="lazy" path="assets/img/young-teaching5.jpg" class="img-fluid rounded z-depth-1" %}</a>
     </div>
 </div>
 <div class="caption">
