@@ -14,7 +14,7 @@
 
 - name: Control
   description: Take control of the Arcade room
-  url: https://arcade.evl.uic.edu/control
+  url: https://midway.evl.uic.edu
   icon: control.png
 
 - name: Guide
