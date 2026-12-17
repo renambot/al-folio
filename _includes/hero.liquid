@@ -1,15 +1,61 @@
-<!-- Home page banner, headline numbers and credit, set in the `hero:` front matter of _pages/about.md -->
+<!--
+  Home page banner, headline numbers and credit, set in the `hero:` front matter of _pages/about.md.
+  The banner rotates through the picture of every news post, newest first, after the main photo.
+  A post with `home_banner: false` in its front matter is left out.
+-->
+{% assign hero_base = page.hero.image | split: '-1400.webp' | first | split: '-800.webp' | first %}
 <div class="arcade-hero">
   <img
+    class="arcade-hero-slide is-active"
     src="{{ page.hero.image | relative_url }}"
     alt="{{ page.hero.alt }}"
     loading="eager"
   >
+  {% assign news = site.news | reverse %}
+  {% for item in news %}
+    {% if item.image and item.home_banner != false %}
+      {% assign base = item.image | split: '-800.webp' | first %}
+      {% unless base == hero_base %}
+        <img
+          class="arcade-hero-slide"
+          data-src="{{ base | append: '-1400.webp' | relative_url | replace: ' ', '%20' }}"
+          alt=""
+          style="object-position: {{ item.image_position | default: 'center' }};"
+        >
+      {% endunless %}
+    {% endif %}
+  {% endfor %}
   <div class="arcade-hero-text">
     <h1>{{ page.hero.title }}</h1>
     <p>{{ page.hero.subtitle }}</p>
   </div>
 </div>
+
+<script>
+  // Show the next banner picture every 9 seconds, fading over 0.7 seconds (the fade is in _arcade.scss).
+  // Each picture is loaded just before it is shown. No rotation for visitors who prefer reduced motion.
+  (function () {
+    var slides = document.querySelectorAll('.arcade-hero-slide');
+    if (slides.length < 2 || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var current = 0;
+    function load(slide) {
+      if (slide.dataset.src) {
+        slide.src = slide.dataset.src;
+        delete slide.dataset.src;
+      }
+    }
+    load(slides[1]);
+    setInterval(function () {
+      if (document.hidden) return;
+      var next = (current + 1) % slides.length;
+      if (!slides[next].complete) return;
+      slides[current].classList.remove('is-active');
+      slides[next].classList.add('is-active');
+      current = next;
+      load(slides[(next + 1) % slides.length]);
+    }, 9000);
+  })();
+</script>
 
 {% if page.hero.intro %}
   <p class="arcade-intro">{{ page.hero.intro }}</p>

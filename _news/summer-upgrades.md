@@ -5,6 +5,7 @@ date: 2026-08-28
 related_posts: true
 tags: [ai, hardware, project]
 image: "assets/img/summer-upgrades-800.webp"
+home_banner: false # keep this picture out of the rotating home page banner
 image_position: left
 ---
 

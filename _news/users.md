@@ -5,6 +5,7 @@ date: 2024-05-01
 related_posts: true
 tags: [software, ai, users, research]
 image: "assets/img/arcade-800.webp"
+home_banner: false # keep this picture out of the rotating home page banner
 ---
 
 <div class="row justify-content-md-center">

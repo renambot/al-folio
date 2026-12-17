@@ -5,6 +5,7 @@ date: 2026-11-23
 related_posts: true
 tags: [ai, research]
 image: "assets/img/llm-usage-800.webp"
+home_banner: false # keep this picture out of the rotating home page banner
 ---
 
 Over its first month, the LLM infrastructure of the Arcade has seen intensive use. Most of the traffic comes from Prof. Miranda's urban analytics group,

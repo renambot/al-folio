@@ -5,6 +5,7 @@ date: 2024-02-01
 related_posts: true
 tags: [ai, hardware, research]
 image: "assets/img/server-800.webp"
+home_banner: false # keep this picture out of the rotating home page banner
 ---
 
 <div class="row mt-3">

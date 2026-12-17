@@ -5,6 +5,7 @@ date: 2025-11-21
 related_posts: true
 tags: [grant, news]
 image: "assets/img/renambot-2024-800.webp"
+home_banner: false # keep this picture out of the rotating home page banner
 ---
 
 **Title**: Scientific Data Management and Visualization to Advance AI for Science

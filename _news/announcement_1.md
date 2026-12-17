@@ -5,6 +5,7 @@ date: 2023-07-10
 related_posts: true
 tags: [grant, mri, research]
 image: "assets/img/doccrendering.png-srcw-800.webp"
+home_banner: false # keep this picture out of the rotating home page banner
 ---
 
 <div class="row mt-3">
