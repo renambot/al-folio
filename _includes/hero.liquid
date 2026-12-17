@@ -35,8 +35,15 @@
   // Show the next banner picture every 9 seconds, fading over 0.7 seconds (the fade is in _arcade.scss).
   // Each picture is loaded just before it is shown. No rotation for visitors who prefer reduced motion.
   (function () {
-    var slides = document.querySelectorAll('.arcade-hero-slide');
+    var slides = Array.prototype.slice.call(document.querySelectorAll('.arcade-hero-slide'));
     if (slides.length < 2 || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    // Keep the wall photo first, and shuffle the news photos on every visit.
+    for (var i = slides.length - 1; i > 1; i--) {
+      var j = 1 + Math.floor(Math.random() * i);
+      var swap = slides[i];
+      slides[i] = slides[j];
+      slides[j] = swap;
+    }
     var current = 0;
     function load(slide) {
       if (slide.dataset.src) {
