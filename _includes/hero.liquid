@@ -1,6 +1,6 @@
 <!--
   Home page banner, headline numbers and credit, set in the `hero:` front matter of _pages/about.md.
-  The banner rotates through the picture of every news post, newest first, after the main photo.
+  The banner shows the main photo and the picture of every news post, in a random order on each visit.
   A post with `home_banner: false` in its front matter is left out.
 -->
 {% assign hero_base = page.hero.image | split: '-1400.webp' | first | split: '-800.webp' | first %}
@@ -37,9 +37,10 @@
   (function () {
     var slides = Array.prototype.slice.call(document.querySelectorAll('.arcade-hero-slide'));
     if (slides.length < 2 || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    // Keep the wall photo first, and shuffle the news photos on every visit.
-    for (var i = slides.length - 1; i > 1; i--) {
-      var j = 1 + Math.floor(Math.random() * i);
+    // Shuffle all the photos on every visit, the wall photo included, and start on the first one.
+    var wall = slides[0];
+    for (var i = slides.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
       var swap = slides[i];
       slides[i] = slides[j];
       slides[j] = swap;
@@ -50,6 +51,11 @@
         slide.src = slide.dataset.src;
         delete slide.dataset.src;
       }
+    }
+    if (slides[0] !== wall) {
+      load(slides[0]);
+      wall.classList.remove('is-active');
+      slides[0].classList.add('is-active');
     }
     load(slides[1]);
     setInterval(function () {
